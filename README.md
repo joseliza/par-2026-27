@@ -75,6 +75,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Jue 26/11 · 13:45‑14:45 | 58 | 2 | Módulo 7.3. Estudiamos cómo un switch utiliza estas direcciones (MAC) para reenviar o descartar tramas a otros dispositivos de una red |  |  |
 | Vie 27/11 · 08:15‑09:15 | 59 | 2 | Módulo 7. Vemos vídeo 7.3.5 - Envío de una trama al gateway predeterminado y hacéis Actividad 7.3.6 ¡El Switch! |  |  |
 | Vie 27/11 · 09:15‑10:15 | 60 | 2 | Módulo 7 | Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer). Entregáis el archivo convertido a formato *.pdf | [Practica_7.3.7_Tabla_MAC_PacketTracer](/unidades/ut-1.2-ethernet/Practica_7.3.7_Tabla_MAC_PacketTracer.odt) |
+| Mar 01/12 · 11:45‑12:45 | 61 | 2 | Módulo 7 | Dejo la primera sesión de hoy para terminar la Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer) |  |
+| Mar 01/12 · 12:45‑13:45 | 62 | 2 | Módulo 7.4. Velocidades y métodos de reenvío del switch |  |  |
 
 ## 📚 Unidades de trabajo
 
