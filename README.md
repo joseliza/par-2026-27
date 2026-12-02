@@ -77,6 +77,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Vie 27/11 · 09:15‑10:15 | 60 | 2 | Módulo 7 | Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer). Entregáis el archivo convertido a formato *.pdf | [Practica_7.3.7_Tabla_MAC_PacketTracer](/unidades/ut-1.2-ethernet/Practica_7.3.7_Tabla_MAC_PacketTracer.odt) |
 | Mar 01/12 · 11:45‑12:45 | 61 | 2 | Módulo 7 | Dejo la primera sesión de hoy para terminar la Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer) |  |
 | Mar 01/12 · 12:45‑13:45 | 62 | 2 | Módulo 7.4. Velocidades y métodos de reenvío del switch |  |  |
+| Jue 03/12 · 12:45‑13:45 | 63 | 2 | Examen crimpado (mitad de la clase) |  |  |
+| Jue 03/12 · 13:45‑14:45 | 64 | 2 | Examen crimpado (mitad de la clase) |  |  |
 
 ## 📚 Unidades de trabajo
 
