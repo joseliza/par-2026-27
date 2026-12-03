@@ -77,8 +77,10 @@ IES Ciudad Jardín · Departamento de Informática
 | Vie 27/11 · 09:15‑10:15 | 60 | 2 | Módulo 7 | Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer). Entregáis el archivo convertido a formato *.pdf | [Practica_7.3.7_Tabla_MAC_PacketTracer](/unidades/ut-1.2-ethernet/Practica_7.3.7_Tabla_MAC_PacketTracer.odt) |
 | Mar 01/12 · 11:45‑12:45 | 61 | 2 | Módulo 7 | Dejo la primera sesión de hoy para terminar la Práctica 7.3.7 – Ver la tabla de direcciones MAC del switch (en Packet Tracer) |  |
 | Mar 01/12 · 12:45‑13:45 | 62 | 2 | Módulo 7.4. Velocidades y métodos de reenvío del switch |  |  |
-| Jue 03/12 · 12:45‑13:45 | 63 | 2 | Examen crimpado (mitad de la clase) |  |  |
-| Jue 03/12 · 13:45‑14:45 | 64 | 2 | Examen crimpado (mitad de la clase) |  |  |
+| Jue 03/12 · 12:45‑13:45 | 63 | 2 | Examen crimpado (apellidos de ÁLVAREZ a HERRERA, ambos inclusive).<br />La otra mitad se queda en el aula con tiempo para el estudio | Examen de crimpado / Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
+| Jue 03/12 · 13:45‑14:45 | 64 | 2 | Examen crimpado (apellidos de LEDESMA a TOLEDO, ambos inclusive).<br />La otra mitad se queda en el aula con tiempo para el estudio | Examen de crimpado / Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
+| Vie 04/12 · 08:15‑09:15 | 65 | 2 | Tiempo para estudio | Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
+| Vie 04/12 · 09:15‑10:15 | 66 | 2 | Tiempo para estudio | Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
 
 ## 📚 Unidades de trabajo
 
@@ -121,9 +123,3 @@ El módulo prepara para los contenidos de CCNA. Los cursos, prácticas y evaluac
 
 - José Manuel Lizana Jiménez: joseliza@iesciudadjardin.com
 - Vicente Segura Jiménez: vicentesegurajimenez@iesciudadjardin.com
-
-_(Horario de tutoría, canal de dudas.)_
-
----
-
-_Programación didáctica completa: solicítala al profesorado o consulta el Departamento de Informática._
