@@ -81,6 +81,10 @@ IES Ciudad Jardín · Departamento de Informática
 | Jue 03/12 · 13:45‑14:45 | 64 | 2 | Examen crimpado (apellidos de LEDESMA a TOLEDO, ambos inclusive).<br />La otra mitad se queda en el aula con tiempo para el estudio | Examen de crimpado / Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
 | Vie 04/12 · 08:15‑09:15 | 65 | 2 | Tiempo para estudio | Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
 | Vie 04/12 · 09:15‑10:15 | 66 | 2 | Tiempo para estudio | Estudio de los módulos 4, 5, 6 y 7 que entrarán en el examen de punto de control de Cisco Netacad del próximo día 11 de diciembre |  |
+| Mar 08/12 · 11:45‑12:45 | 67 | 3 | Festivo |  |  |
+| Mar 08/12 · 12:45‑13:45 | 68 | 3 | Festivo |  |  |
+| Jue 10/12 · 12:45‑13:45 | 69 | 3 | Módulo 8. Capa de red |  | [ITN_Module_8_alumnado](/unidades/ut-1.3-comunicacion-entre-redes/ITN_Module_8_alumnado.pdf) |
+| Jue 10/12 · 13:45‑14:45 | 70 | 3 | Módulo 8. Capa de red |  |  |
 
 ## 📚 Unidades de trabajo
 
@@ -88,7 +92,7 @@ IES Ciudad Jardín · Departamento de Informática
 |-----|----|--------|:--------:|:------:|
 | 1.ª | 1 | Conectividad de red y comunicaciones | 18 | ✅ |
 | 1.ª | 2 | Conceptos de Ethernet | 35 | 🔄 |
-| 1.ª | 3 | Comunicación entre redes | 12 | ⏳ |
+| 1.ª | 3 | Comunicación entre redes | 12 | 🔄 |
 | 1.ª | 4 | Direccionamiento IP | 24 | ⏳ |
 | 2.ª | 5 | Comunicaciones de aplicaciones de red | 8 | ⏳ |
 | 2.ª | 6 | Creación y securización de una red pequeña | 8 | ⏳ |
