@@ -84,7 +84,7 @@ IES Ciudad Jardín · Departamento de Informática
 | Mar 08/12 · 11:45‑12:45 | 67 | 3 | Festivo |  |  |
 | Mar 08/12 · 12:45‑13:45 | 68 | 3 | Festivo |  |  |
 | Jue 10/12 · 12:45‑13:45 | 69 | 3 | Módulo 8. Capa de red |  | [ITN_Module_8_alumnado](/unidades/ut-1.3-comunicacion-entre-redes/ITN_Module_8_alumnado.pdf) |
-| Jue 10/12 · 13:45‑14:45 | 70 | 3 | Módulo 8. Capa de red |  |  |
+| Jue 10/12 · 13:45‑14:45 | 70 | 3 | Módulo 8. Capa de red |  | [Encabezado IPv4](/unidades/ut-1.4-direccionamiento-ip/Encabezado%20IPv4.jpeg) |
 | Vie 11/12 · 08:15‑09:15 | 71 | 2 | Examen de punto de control: Examen de conceptos de Ethernet (4-7) |  |  |
 | Vie 11/12 · 09:15‑10:15 | 72 | 3 | Módulo 8. Capa de red |  |  |
 
