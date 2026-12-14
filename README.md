@@ -87,7 +87,7 @@ IES Ciudad Jardín · Departamento de Informática
 | Jue 10/12 · 13:45‑14:45 | 70 | 3 | Módulo 8. Capa de red |  | [Encabezado IPv4](/unidades/ut-1.4-direccionamiento-ip/Encabezado%20IPv4.jpeg) |
 | Vie 11/12 · 08:15‑09:15 | 71 | 2 | Examen de punto de control: Examen de conceptos de Ethernet (4-7) |  |  |
 | Vie 11/12 · 09:15‑10:15 | 72 | 3 | Módulo 8. Capa de red |  |  |
-| Mar 15/12 · 11:45‑12:45 | 73 | 3 | Módulo 8.6. Paquete Ipv6 |  |  |
+| Mar 15/12 · 11:45‑12:45 | 73 | 3 | Módulo 8.3. Paquete Ipv6 |  |  |
 | Mar 15/12 · 12:45‑13:45 | 74 | 3 | Módulos 8.4 y 8.5. Enrutamiento | Estudiaremos la tabla de enrutamiento de nuestro PC |  |
 
 ## 📚 Unidades de trabajo
