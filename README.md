@@ -7,7 +7,7 @@ IES Ciudad Jardín · Departamento de Informática
 - **Duración:** 192 horas (6 horas semanales): 174 h en el centro y 18 h en la fase de formación en empresa (del 11 de enero al 29 de enero)
 - **Profesorado:** José Manuel Lizana Jiménez
 
-- **Programación didáctica:** [Versión aprobada (PDF)](/programacion/Programacion_0370_2026-2027.pdf) · aprobada el 16/11/2026
+- **Programación didáctica:** [Versión aprobada (PDF)](/programacion/Programacion_0370_2026-2027.pdf) · aprobada el 17/12/2026
 
 ## 🗂️ Planificación diaria
 
@@ -89,6 +89,10 @@ IES Ciudad Jardín · Departamento de Informática
 | Vie 11/12 · 09:15‑10:15 | 72 | 3 | Módulo 8. Capa de red |  |  |
 | Mar 15/12 · 11:45‑12:45 | 73 | 3 | Módulo 8.3. Paquete Ipv6 |  |  |
 | Mar 15/12 · 12:45‑13:45 | 74 | 3 | Módulos 8.4 y 8.5. Enrutamiento | Estudiaremos la tabla de enrutamiento de nuestro PC |  |
+| Jue 17/12 · 12:45‑13:45 | 75 | 3 | Módulos 8.4 y 8.5. Enrutamiento |  |  |
+| Jue 17/12 · 13:45‑14:45 | 76 | 3 | Módulos 8.4 y 8.5. Enrutamiento |  |  |
+| Vie 18/12 · 08:15‑09:15 | 77 |  |  |  |  |
+| Vie 18/12 · 09:15‑10:15 | 78 |  |  |  |  |
 
 ## 📚 Unidades de trabajo
 
