@@ -91,8 +91,8 @@ IES Ciudad Jardín · Departamento de Informática
 | Mar 15/12 · 12:45‑13:45 | 74 | 3 | Módulos 8.4 y 8.5. Enrutamiento | Estudiaremos la tabla de enrutamiento de nuestro PC |  |
 | Jue 17/12 · 12:45‑13:45 | 75 | 3 | Módulos 8.4 y 8.5. Enrutamiento |  |  |
 | Jue 17/12 · 13:45‑14:45 | 76 | 3 | Módulos 8.4 y 8.5. Enrutamiento |  |  |
-| Vie 18/12 · 08:15‑09:15 | 77 |  |  |  |  |
-| Vie 18/12 · 09:15‑10:15 | 78 |  |  |  |  |
+| Vie 18/12 · 08:15‑09:15 | 77 | 3 | Módulos 8.4 y 8.5. Enrutamiento | Propongo hacer una práctica de Packet Tracer | [Práctica introductoria de enrutamiento - Packet Tracer - Ruta por Defecto](/unidades/ut-1.3-comunicacion-entre-redes/Pr%C3%A1ctica%20introductoria%20de%20enrutamiento%20-%20Packet%20Tracer%20-%20Ruta%20por%20Defecto.pdf) |
+| Vie 18/12 · 09:15‑10:15 | 78 | 3 | Módulos 8.4 y 8.5. Enrutamiento |  |  |
 
 ## 📚 Unidades de trabajo
 
